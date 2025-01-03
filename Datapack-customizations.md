@@ -7,3 +7,10 @@ In this category, you can get solutions for following things:
 - [Crop seed recipe](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
 - Crop fruit to material recipe
 - Crop block loot table (what will drop when destroying the crop block)
+
+## Important
+By browing game directories, you might find data files in `.../<GameDir>/config/croparia/data/...`.
+This is where Croparia IF automize the data insertion, and you are **NOT SUGGESTED** to modify any data inside.
+Because Croparia IF will try to override all these files by default, which means any changes you've made here might be lost.
+
+However, it is pretty fine if you just want to see the definition of the data files (i.e. you are in "read-only" mode).
