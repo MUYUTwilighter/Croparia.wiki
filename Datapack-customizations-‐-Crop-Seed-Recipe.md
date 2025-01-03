@@ -1,3 +1,5 @@
+[<- Back to Datapack-customizations](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations)
+
 By default, the crop seed recipe is located in the data pack location `.../data/croparia/recipes/crafting/seed/<CropName>.json`
 
 To modify it, you should first create the recipe json file with relative location respectful to the path above.
