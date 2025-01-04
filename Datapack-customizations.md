@@ -10,8 +10,8 @@ In this category, you can get solutions for following things:
 - [Crop fruit to material recipe](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Fruit-to-Material-Recipe)
 - [Crop block loot table](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Block-Loot-Table) (what will drop when destroying the crop block)
 - [Infusor recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Infusor-recipe-scheme)
-- [Ritual recipe scheme]()
-- [Ritual structure]()
+- [Ritual recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme)
+- [Ritual structure](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-Structure)
 
 ## Important
 By browing game directories, you might find data files in `.../<GameDir>/config/croparia/data/...`.
