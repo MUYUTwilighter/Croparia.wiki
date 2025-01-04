@@ -9,7 +9,7 @@ Then write whatever types of recipe into it, as long as it is valid.
 
 ### 1. Locate the default recipe path
 
-The crop name for `croparia:seed_crop_netherite` is `netherite`, which is the trailing string after `...seed_crop_`.
+The crop name for `croparia:fruit_netherite` is `netherite`, which is the trailing string after `...fruit`.
 Thus, the recipe path is `.../data/croparia/recipes/crafting/material/netherite.json`.
 
 ### 2. Create the recipe file
