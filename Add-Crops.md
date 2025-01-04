@@ -69,7 +69,7 @@ Format:
 ```json
 {
   ...
-  dependencies: [
+  "dependencies": [
     ["first", "mod", "set"],
     ["second", "mod", "set"]
   ]
