@@ -1,7 +1,7 @@
 Welcome to the **Croparia-IF** wiki!
 
 This is the place where you can find solutions for:
-- [Data pack customization](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations)
-- [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization)
+- [Data customization](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations) (recipes & loot tables)
+- [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization) (models, textures, translations)
 - Crop definition
 - Configuration
