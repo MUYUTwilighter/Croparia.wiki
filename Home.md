@@ -4,6 +4,6 @@ If you are confused about questions like "How to craft..." or "How to build...",
 
 This is the place where you can find solutions for:
 - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/Add-Crops)
+- [Configuration](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)
 - [Data customization](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations) (recipes & loot tables)
 - [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization) (models, textures, translations)
-- [Configuration](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)
