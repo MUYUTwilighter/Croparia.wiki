@@ -11,3 +11,7 @@ The properties are as follows:
 - `ritual`: Enable ritual stand functionality. Default: `true`
 - `cauldron`: Enable elemental potion functionality on cauldrons. Default: `true`
 ` `compatGen`: Generating and override crop definition files for modded materials. Default: `true`
+
+If you want to configure blacklist for `croparia:horn_plenty` and `croparia:midas_hand`, use datapack to update the corresponding tags:
+- `#croparia:horn_plenty_blacklist`: food that `croparia:horn_plenty` cannot summon
+- `#croparia:midas_hand_immune`: block & entity where `croparia:midas_hand` cannot be make an effect
