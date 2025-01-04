@@ -9,7 +9,7 @@ Then write whatever types of recipe into it, as long as it is valid.
 
 ### 1. Locate the default recipe path
 
-The crop name for `croparia:block_crop_netherite` is `netherite`, which is the trailing string after `...seed_crop_`.
+The crop name for `croparia:block_crop_netherite` is `netherite`, which is the trailing string after `...block_crop_`.
 Thus, the loot table path is `.../data/croparia/loot_tables/blocks/block_crop_<CropName>.json`.
 
 ### 2. Create the loot table file
