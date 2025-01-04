@@ -5,7 +5,7 @@ Here we are more focused on "where to" things, rather than data pack itself.
 
 In this category, you can get solutions for following things:
 - [Crop seed recipe](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
-- Crop fruit to material recipe
+- [Crop fruit to material recipe](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Fruit-to-Material-Recipe)
 - Crop block loot table (what will drop when destroying the crop block)
 
 ## Important
