@@ -9,6 +9,7 @@ In this category, you can get solutions for following things:
 - Crop Block Resource
 - Crop Seed Model
 - Crop Fruit Model
+- Crop Name Translation
 
 ## Important
 By browing game directories, you might find resource files in `.../<GameDir>/config/croparia/assets/...`.
