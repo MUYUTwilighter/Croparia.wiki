@@ -13,5 +13,6 @@ The properties are as follows:
 ` `compatGen`: Generating and override crop definition files for modded materials. Default: `true`
 
 If you want to configure blacklist for `croparia:horn_plenty` and `croparia:midas_hand`, use datapack to update the corresponding tags:
-- `#croparia:horn_plenty_blacklist`: food that `croparia:horn_plenty` cannot summon
-- `#croparia:midas_hand_immune`: block & entity where `croparia:midas_hand` cannot be make an effect
+- (item) `#croparia:horn_plenty_blacklist`: food that `croparia:horn_plenty` cannot summon
+- (block) `#croparia:midas_hand_immune`: blocks that `croparia:midas_hand` cannot be make an effect
+- (entity type) `#croparia:midas_hand_immune`: entity types that `croparia:midas_hand` cannot be make an effect
