@@ -6,7 +6,7 @@ If you are not familiar with resource pack development, you should check somewhe
 Here we are more focused on "where to" things, rather than data pack itself.
 
 In this category, you can get solutions for following things:
-- Crop Block Resource
+- [Crop Block Resource](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Block-Resource)
 - Crop Seed Model
 - Crop Fruit Model
 - Crop Name Translation
