@@ -6,7 +6,7 @@ If you are not familiar with resource pack development, you should check somewhe
 Here we are more focused on "where to" things, rather than data pack itself.
 
 In this category, you can get solutions for following things:
-- [Crop Block Resource](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Block-Resource)
+- [Crop Block Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Block-Appearance)
 - [Crop Seeds Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
 - [Crop Fruit Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Fruit-Appearance)
 - [Crop Name Translation](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Translations)
