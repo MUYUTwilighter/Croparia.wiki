@@ -9,7 +9,7 @@
 >>> - [Ritual recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme)
 >>> - [Ritual structure](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-Structure)
 >> - [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization) (models, textures, translations)
->>> - [Crop Block Resource](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Block-Resource)
+>>> - [Crop Block Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Block-Appearance)
 >>> - [Crop Seeds Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
 >>> - [Crop Fruit Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Fruit-Appearance)
 >>> - [Crop Name Translation](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Translations)
