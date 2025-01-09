@@ -23,7 +23,7 @@ Taking `croparia:horn_plenty` as example, the ritual recipe is like this:
 }
 ```
 Fields:
-> - `type`: the recipe type, set to `croparia:infusor` if you want to use infusion type
+> - `type`: the recipe type, set to `croparia:ritual` if you want to use ritual recipe type
 > - `tier`: tier of the ritual, should between `1` to `3` inclusive
 > - `ingredient`: the item need to be thrown on the infusor
 >> - [Optional] `id`: item id, should not be set when `tag` is set
