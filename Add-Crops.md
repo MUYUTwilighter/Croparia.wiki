@@ -4,7 +4,7 @@ Croparia IF allows you to define new crops that can grow customized materials.
 
 You can either use [the Dalarion way](https://www.curseforge.com/minecraft/mc-mods/croparia) or follow the steps above to create your own crop.
 
-**Notice: Your changes to the customized crops will only be effective after the game reboot.**
+**Notice: Your changes to the custom crops will only be effective after the game reboot.**
 
 ### 1. Know your material
 
