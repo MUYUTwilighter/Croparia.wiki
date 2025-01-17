@@ -13,3 +13,4 @@
 >>> - [Crop Seeds Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
 >>> - [Crop Fruit Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Fruit-Appearance)
 >>> - [Crop Name Translation](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Translations)
+>> - [KubeJS support](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support)
