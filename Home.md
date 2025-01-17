@@ -7,3 +7,4 @@ This is the place where you can find solutions for:
 - [Configuration](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)
 - [Data customization](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations) (recipes & loot tables)
 - [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization) (models, textures, translations)
+- [KubeJS support](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support)
