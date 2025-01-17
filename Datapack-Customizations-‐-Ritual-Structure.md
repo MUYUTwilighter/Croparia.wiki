@@ -73,7 +73,7 @@ Taking `croparia:ritual_stand` as example:
 ```
 
 Fields:
-> - `type`: recipe type, set to `croparia:ritual_structure` if you want to use infusion type
+> - `type`: recipe type, it must be `croparia:ritual_structure` to make it work
 > - `keys`: pattern key mapping, used to identifies the character key with its block state predicate
 >> - `{character key}`: a alphabetic uppercased character key, should not be following: `[SPACE]`, `.`, `$` and `*`
 >>> - [Optional] `block`: block specification, could be block id or block tag. A hashtag is required if it is a tag
