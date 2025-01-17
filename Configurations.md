@@ -10,7 +10,8 @@ The properties are as follows:
 - `infusor`: Enable infusor functionality. Default: `true`
 - `ritual`: Enable ritual stand functionality. Default: `true`
 - `cauldron`: Enable elemental potion functionality on cauldrons. Default: `true`
-` `compatGen`: Generating and override crop definition files for modded materials. Default: `true`
+- `compatGen`: Generating and override crop definition files for modded materials. Default: `true`
+- `blacklist`: Blacklist for crop names, if a crop with name in the list, it will not be registered. Default: [] (empty)
 
 If you want to configure blacklist for `croparia:horn_plenty` and `croparia:midas_hand`, use datapack to update the corresponding tags:
 - (item) `#croparia:horn_plenty_blacklist`: food that `croparia:horn_plenty` cannot summon
