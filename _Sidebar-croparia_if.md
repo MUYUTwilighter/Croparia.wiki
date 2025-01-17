@@ -14,3 +14,4 @@
 >>> - [Crop Fruit Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Fruit-Appearance)
 >>> - [Crop Name Translation](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Translations)
 >> - [KubeJS support](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support)
+>>> - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support-%E2%80%90-Add-Crops)
