@@ -34,5 +34,5 @@ Fields:
 >> - [Optional] `block`: block specification, could be block id or block tag. A hashtag is required if it is a tag
 >> - [Optional] `properties`: the block state properties. Note that the value should always be string
 > - `result`: the output item
->> - `id`: item id
+>> - `id`: item id, note that if the result item is spawn egg, it will be "used" on the ritual stand to summon the entity
 >> - `Count`: item count, notice that it is camel cased.
