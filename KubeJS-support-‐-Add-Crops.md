@@ -6,7 +6,7 @@ As the crop registration is related to item & block registration, you have to do
 
 ```js
 const CropRegistry = Java.loadClass("cool.muyucloud.croparia.kubejs.CropRegistry");
-let crops = new CropRegistry();
+let crops = new CropRegistry("MyCropRegistry");  // The name param is optional
 crops.simpleCrop(
     "example", "minecraft:enchanted_golden_apple", 0xABCDEF, 5, "CROP", "item.minecraft.enchanted_golden_apple",
     {
