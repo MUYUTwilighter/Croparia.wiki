@@ -10,7 +10,7 @@ The properties are as follows:
 - `fruitUse`: Enable fruit items to generate the material by use them on the block. Default: `true`
 - `infusor`: Enable infusor functionality. Default: `true`
 - `ritual`: Enable ritual stand functionality. Default: `true`
-- `blacklist`: Blacklist for crop names, if a crop with name in the list, it will not be registered. You can use `@modid` to disable crop derived from a specified mod. Default: [] (empty)
+- `blacklist`: Blacklist for crop names, if a crop with name in the list, it will not be registered. You can use `@modid` to disable all crops derived from a specified mod. Default: [] (empty)
 
 If you want to configure blacklist for `croparia:horn_plenty` and `croparia:midas_hand`, use datapack to update the corresponding tags:
 - (item) `#croparia:horn_plenty_blacklist`: food that `croparia:horn_plenty` cannot summon
