@@ -1,5 +1,6 @@
 > - [Home](https://github.com/MUYUTwilighter/Croparia/wiki)
 >> - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/Add-Crops)
+>> - [Commands](https://github.com/MUYUTwilighter/Croparia/wiki/Commands)
 >> - [Configuration](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)
 >> - [Data customization](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations) (recipes & loot tables)
 >>> - [Crop seed recipe](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
