@@ -1,3 +1,5 @@
+[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+
 Since 0.2.0-pre-2, Croparia IF has provided commands to debug the crops.
 
 ## Client commands
