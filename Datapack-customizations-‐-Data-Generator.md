@@ -51,6 +51,24 @@ A **Placeholder** is an inline text marker to be replaced or processed when gene
 - `{translation_key}`: Transaction key defined by crop definition
 - `{translation.<language_name>}`: Custom translation for the specified language name. Note that it is only responsible for custom translations defined in the crop definition.
 
+After this, your generator file should look like this:
+
+```
+@path=croparia/recipe/example/{name}.json
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "{fruit}"
+    }
+  ],
+  "result": {
+    "item": "{result}",
+    "count": {result_count.2}
+  }
+}
+```
+
 ### 4. [Optional] Other meta tags
 
 There are other optional meta tags to provide controlling features. You should always add those tags at the head of your generator files.
