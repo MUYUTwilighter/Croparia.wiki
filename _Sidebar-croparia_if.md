@@ -11,6 +11,7 @@
 >>> - [Ritual structure](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-Structure)
 >>> - [Data Generator](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Data-Generator) (batch processing)
 >> - [KubeJS support](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support)
+>>> - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support-%E2%80%90-Add-Crops)
 >> - [Recipe Wizard](https://github.com/MUYUTwilighter/Croparia/wiki/Recipe-Wizard)
 >> - [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization) (models, textures, translations)
 >>> - [Crop Block Appearance](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization-%E2%80%90-Crop-Block-Appearance)
