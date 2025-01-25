@@ -48,7 +48,7 @@ A **Placeholder** is an inline text marker to be replaced or processed when gene
 - `{result}`: Specified material item id, which is either specified crop material item or the first item in the crop material tag.
 - `{result_count.<integer>}`: A count widget for the item represented by `{result}`. When specified number exceeds the maximum stack size of the item, this will be replaced by that stack size.
 - `{result_path}`: `{result}` without name namespace, usually used for `@path` definition as `:` is not allowed in a path.
-- `{translation_key}`: Transaction key defined by crop definition
+- `{translation_key}`: Translation key defined by crop definition
 - `{translation.<language_name>}`: Custom translation for the specified language name. Note that it is only responsible for custom translations defined in the crop definition.
 
 After this, your generator file should look like this:
