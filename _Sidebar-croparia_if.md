@@ -9,7 +9,7 @@
 >>> - [Infusor recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Infusor-recipe-scheme)
 >>> - [Ritual recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme)
 >>> - [Ritual structure](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-Structure)
->>> - [Data Generator](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Data-Generator)
+>>> - [Data Generator](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Data-Generator) (batch processing)
 >> - [KubeJS support](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support)
 >> - [Recipe Wizard](https://github.com/MUYUTwilighter/Croparia/wiki/Recipe-Wizard)
 >> - [Resource customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization) (models, textures, translations)
