@@ -12,6 +12,7 @@ In this category, you can get solutions for following things:
 - [Infusor recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Infusor-recipe-scheme)
 - [Ritual recipe scheme](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme)
 - [Ritual structure](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-Customizations-%E2%80%90-Ritual-Structure)
+- [Data Generator](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Data-Generator)
 
 ## Important
 By browing game directories, you might find data files in `.../<GameDir>/config/croparia/data/...`.
