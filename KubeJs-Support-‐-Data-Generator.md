@@ -14,7 +14,7 @@ const DataGeneratorCreator = Java.loadClass("cool.muyucloud.croparia.kubejs.Data
  * @param enabled    [Optional: null for true] Whether the generator is enabled. If null, it will be treated as true.
  * @param path       The path to the generator.
  * @param dependency [Optional: null for empty] The dependency of the generator. If null, it will default to "minecraft".
- * @param crops      [Optional: null for all crops] The list of crops for the generator.
+ * @param crops      [Optional: empty list for all crops] The list of crops for the generator.
  * @param template   The template for the generator.
 */
 DataGeneratorCreator.create(true, "croparia/recipe/example/{name}.json", "minecraft", ["example", "example2"], '''
