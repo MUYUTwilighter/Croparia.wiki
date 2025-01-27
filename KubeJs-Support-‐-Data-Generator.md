@@ -29,5 +29,6 @@ DataGeneratorCreator.create(true, "croparia/recipe/example/{name}.json", "minecr
     "count": {result_count.2}
   }
 }`)
+```
 
 The generator added by KubeJs will be automatically cleared on every reload.
