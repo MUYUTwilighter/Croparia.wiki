@@ -17,7 +17,7 @@ const DataGeneratorCreator = Java.loadClass("cool.muyucloud.croparia.kubejs.Data
  * @param crops      [Optional: empty list for all crops] The list of crops for the generator.
  * @param template   The template for the generator.
 */
-DataGeneratorCreator.create(true, "croparia/recipe/example/{name}.json", "minecraft", ["example", "example2"], '''
+DataGeneratorCreator.create(true, "croparia/recipe/example/{name}.json", "minecraft", ["example", "example2"], `
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
@@ -31,6 +31,6 @@ DataGeneratorCreator.create(true, "croparia/recipe/example/{name}.json", "minecr
   }
 }
 ''')
-```
+`
 
 The generator added by KubeJs will be automatically cleared on every reload.
