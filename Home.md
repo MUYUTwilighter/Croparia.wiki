@@ -1,6 +1,6 @@
 Welcome to the **Croparia-IF** wiki!
 
-If you are confused about questions like "How to craft..." or "How to build...", the answer is always "Install Roughly Enought Items".
+If you are confused about questions like "How to craft..." or "How to build...", the answer is always "Install Roughly Enough Items".
 
 This is the place where you can find solutions for:
 - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/Add-Crops)
