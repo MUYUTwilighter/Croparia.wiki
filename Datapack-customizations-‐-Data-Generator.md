@@ -79,10 +79,19 @@ There are other optional meta tags to provide controlling features. You should a
 
 ## Q&A
 
-### How to disable default data generators?
+### How to modify default data generators?
 
-Croparia IF will try to create default data generators only when they are missing in the generator directory. 
+Croparia IF will try to create default data generators only when they are missing in the generator directory. So your changes to the default data generators will make an effect as long as it's valid.
 To disable it, open the generator file, add meta `@enabled=false` or edit `@enabled=true` to `@enabled=false`.
+
+### How to modify the generated data only for only a few crops?
+
+There are situations where users only want to modify data files for only a few crops without influencing other crops. If the amount of related crops is not too much, I recommend that you can define a datapack to do the work, as the generated data by Croparia IF have the lowest priority and can be overloaded easily.
+
+**Since Croparia IF 0.2.2**, DataGenerator API will no longer validate the duplication of `@path` of the data generators, and will execute all generators following such order: Execute all data generator files (ordered by your file system) first, then execute KubeJS definition. Thus, you can meet your need by defining a new data generator. You just need to notice a few points:
+- If you were to define via file definitions, make sure the file is below the target generator in your file system.
+- Use `@crops` to limit the effect
+- Define generators just like any other normal one!
 
 ### What about files that integrate the crop definitions? (tags, languages)
 
