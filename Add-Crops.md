@@ -110,7 +110,7 @@ Format:
 ```json
 {
   ...
-  "translation_key": "item.modid.item"
+  "translationKey": "item.modid.item"
   ...
 }
 ```
