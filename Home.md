@@ -2,7 +2,10 @@ Welcome to the **Croparia-IF** wiki!
 
 If you are confused about questions like "How to craft..." or "How to build...", the answer is always "Install [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)".
 
-This is the place where you can find solutions for:
+For Player:
+- [Basic Guide to Croparia IF](https://github.com/MUYUTwilighter/Croparia/wiki/Basic-Guide-to-Croparia-IF)
+
+For Developer:
 - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/Add-Crops)
 - [Commands](https://github.com/MUYUTwilighter/Croparia/wiki/Commands)
 - [Configuration](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)
