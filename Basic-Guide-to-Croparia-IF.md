@@ -10,7 +10,7 @@ Since the mod introduces new recipe types and multi-block structures, it's stron
 
 This guide will combine progress advancements and game progression for teaching purposes.
 
-### 1. (Mainline) Ore Magic Seeds
+### 1. (Mainline) Croparia
 First, you need to find and mine Elemental Ore in caves. You need at least an iron pickaxe to mine it.
 
 ![image](https://github.com/user-attachments/assets/743ae1b3-c2de-4da6-baf7-b75cf2c690c9)
