@@ -135,7 +135,7 @@ If you're playing MC 1.18.2 or earlier, you’ve reached the end of the mod's co
 
 ### 10. (Extension) Danger, Even More Danger, Can't Eat It All, You Win!, King's Curse, Endless Harvest
 
-Apart from Tier 1 Elemental Rituals, this mod also has more advanced and dangerous Tier 2 and Tier 3 rituals. These rituals can be used to craft interesting relics (see wiki documentation).
+Apart from Tier 1 Elemental Rituals, this mod also has more advanced and dangerous Tier 2 and Tier 3 rituals. These rituals can be used to craft interesting relics (see inventory side bar of REI or EMI).
 
 Similar to 6. Where the Elements Extract, simply refer to the ritual structure shown in REI or EMI for setup. Note that these rituals require a block called Activated Shrieker:
 
