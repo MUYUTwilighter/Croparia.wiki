@@ -16,7 +16,7 @@ First, you need to find and mine Elemental Ore in caves. You need at least an ir
 ![image](https://github.com/user-attachments/assets/743ae1b3-c2de-4da6-baf7-b75cf2c690c9)
 ![image](https://github.com/user-attachments/assets/1f93466a-afa4-4cf9-9efb-cbf229ff70a5)
 
-Mining it will drop Elemental Shards, and picking them up will unlock the root advancement Ore Magic Seeds.
+Mining it will drop Elematilius, and picking them up will unlock the root advancement Croparia.
 
 ![image](https://github.com/user-attachments/assets/1f5de63d-ed4b-4d87-9698-d71ee0bc62bd)
 
