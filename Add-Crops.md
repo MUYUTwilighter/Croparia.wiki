@@ -140,7 +140,7 @@ With all the steps above, the whole file (if all the optional field are set) sho
   "material": "material_item_id:here",
   "type": "crop",
   "tier": 3,
-  "translation_key": "item.modid.item",
+  "translationKey": "item.modid.item",
   "color": "0x8b8b8b",
   "translations": {
     "en_us": "My translation result",
