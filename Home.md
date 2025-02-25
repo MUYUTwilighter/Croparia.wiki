@@ -4,6 +4,7 @@ If you are confused about questions like "How to craft..." or "How to build...",
 
 For Player:
 - [Basic Guide to Croparia IF](https://github.com/MUYUTwilighter/Croparia/wiki/Basic-Guide-to-Croparia-IF)
+- [Compatible Materials](https://github.com/MUYUTwilighter/Croparia/wiki/Compatible-Materials)
 
 For Developer:
 - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/Add-Crops)
