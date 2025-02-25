@@ -1,5 +1,9 @@
 > - [Home](https://github.com/MUYUTwilighter/Croparia/wiki)
 
+**For Players**
+>> - [Basic Guide to Croparia IF](https://github.com/MUYUTwilighter/Croparia/wiki/Basic-Guide-to-Croparia-IF)
+>> - [Compatible Materials](https://github.com/MUYUTwilighter/Croparia/wiki/Compatible-Materials)
+
 **For Developers**
 >> - [Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/Add-Crops)
 >> - [Commands](https://github.com/MUYUTwilighter/Croparia/wiki/Commands)
