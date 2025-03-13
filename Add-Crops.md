@@ -23,11 +23,15 @@ Then, type in command
 Argument `<color>`, which indicates the color of the crop, is mandantory, and should be a heximal number with prefix `0x`. `[type]` (default to `crop`) and `[name]` (default to path name of the material ID) are optional.
 
 If the command successfully executed, a json file will be generated in the [`cropPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations), and you need to reboot the game to make it effective.
+
 ![image](https://github.com/user-attachments/assets/28eeefb5-53d5-4ab4-8333-e546354ebe80)
+
 You can click on the path shown in the chatbox to open the json file, and modify whatever you need following [instructions below]( #II. Text-based Crop Definition)
 
 If the result shows "Duplicated crop...Try another name?", that means there's existing crop definition with the same name, or a duplicated file is in your [`cropPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations).
+
 ![image](https://github.com/user-attachments/assets/20030de7-19a8-445a-bc43-b3d81cdce7c9)
+
 Before you fix it, please make sure whether there is an existing crop that already meets your need. If not, click on the "try another name" in the former result, then use another name until no more duplication.
 
 ## II. Text-based Crop Definition
