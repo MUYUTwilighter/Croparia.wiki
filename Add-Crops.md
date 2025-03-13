@@ -8,6 +8,30 @@ KubeJS is also an option to add crops, see also [KubeJS support - Add Crops](htt
 
 **Notice: Your changes to the custom crops will only be effective after the game reboot.**
 
+## I. Quick-generation with Commands
+
+Since Croparai IF 0.2.6, you can quickly create a customized crop definition via command.
+
+![image](https://github.com/user-attachments/assets/961996df-dfdf-41b2-97b0-1c3be9a3d5e7)
+
+As the image shows, take the material item in your main hand, and the croparia item (which indicates the tier of the crop) in your off hand.
+
+Then, type in command
+- (For client local) `/croparia create <color> [type] [name]`
+- (For server, same effect if in single player mode) `/cropariaServer create <color> [type] [name]`
+
+Argument `<color>`, which indicates the color of the crop, is mandantory, and should be a heximal number with prefix `0x`. `[type]` (default to `crop`) and `[name]` (default to path name of the material ID) are optional.
+
+If the command successfully executed, a json file will be generated in the [`cropPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations), and you need to reboot the game to make it effective.
+![image](https://github.com/user-attachments/assets/28eeefb5-53d5-4ab4-8333-e546354ebe80)
+You can click on the path shown in the chatbox to open the json file, and modify whatever you need following [instructions below](#II. Text-based Crop Definition)
+
+If the result shows "Duplicated crop...Try another name?", that means there's existing crop definition with the same name, or a duplicated file is in your [`cropPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations).
+![image](https://github.com/user-attachments/assets/20030de7-19a8-445a-bc43-b3d81cdce7c9)
+Before you fix it, please make sure whether there is an existing crop that already meets your need. If not, click on the "try another name" in the former result, then use another name until no more duplication.
+
+## II. Text-based Crop Definition
+
 ### 1. Know your material
 
 You first need to know which item the crop is going to grow.
