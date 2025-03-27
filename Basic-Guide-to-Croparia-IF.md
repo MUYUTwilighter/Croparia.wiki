@@ -91,11 +91,11 @@ Some blocks in the structure have attribute requirements! For example, the coal 
 
 You can check block attributes in the F3 debug info by looking at the block.
 
-![image](https://github.com/user-attachments/assets/3bda2768-0307-4d81-8974-163d1fb25172)
+![image](https://github.com/user-attachments/assets/71587a6c-8194-4ffe-af7f-5857894a760c)
 
 When the Ritual Stand is built correctly, it should look like this. If you drop an item on the altar and see the message "The elematilius rejects your offering," the structure is successful. Otherwise, it will show "The elematilius does not respond to the ritual."
 
-![image](https://github.com/user-attachments/assets/71587a6c-8194-4ffe-af7f-5857894a760c)
+![image](https://github.com/user-attachments/assets/5dce7a33-edab-40ab-9f58-e210e23ec7e1)
 
 ### 7. (Mainline) Heart of the Land
 
@@ -103,7 +103,7 @@ With the Tier 1 Elemental Ritual set up, you can start summoning other elemental
 
 First, check the recipe for **Elemental Earth**:
 
-![image](https://github.com/user-attachments/assets/5dce7a33-edab-40ab-9f58-e210e23ec7e1)
+![07 1](https://github.com/user-attachments/assets/a1cf2352-09d8-495a-b552-7ab712194756)
 
 The left side of the recipe shows the input blocks, while the top shows the items that need to be dropped on the Ritual Stand.
 
@@ -113,7 +113,7 @@ You can find input block positions on the earlier ritual structure page:
 
 It should look like this when placed:
 
-![image](https://github.com/user-attachments/assets/21262a86-256c-4076-9a63-b2547ff2a4bb)
+![07 3](https://github.com/user-attachments/assets/31e1cbd7-3fa5-46b3-8b6e-cb8784aa11f4)
 
 Drop the required item onto the Ritual Stand or right-click the altar to trigger the crafting process.
 
