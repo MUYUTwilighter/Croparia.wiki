@@ -1,77 +1,99 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+Here's a polished, optimized version of your documentation text:
 
-Croparia IF allows you to define new crops that can grow customized materials.
+---
 
-You can either use [the Dalarion way](https://www.curseforge.com/minecraft/mc-mods/croparia) or follow the steps above to create your own crop.
+[< Back to Home](Home)
 
-KubeJS is also an option to add crops, see also [KubeJS support - Add Crops](KubeJS-support-%E2%80%90-Add-Crops).
+Croparia IF allows you to define new crops that can produce customized materials.
 
-**Notice: Your changes to the custom crops will only be effective after the game reboot.**
+You can create new crops using either [the Dalarion way](https://www.curseforge.com/minecraft/mc-mods/croparia) or by following the detailed steps below.
 
-## I. Quick-generation with Commands
+Additionally, you can use KubeJS. Refer to [KubeJS Support - Add Crops](KubeJS-support-%E2%80%90-Add-Crops) for details.
 
-Since Croparai IF 0.2.6, you can quickly create a customized crop definition via command.
+**Note:** Your changes to custom crops take effect only after restarting the game.
 
-![image](https://github.com/user-attachments/assets/961996df-dfdf-41b2-97b0-1c3be9a3d5e7)
+---
 
-As the image shows, take the material item in your main hand, and the croparia item (which indicates the tier of the crop) in your off hand.
+## I. Quick Crop Generation via Commands
 
-Then, type in command
-- (For client local) `/croparia create <color> [type] [name]`
-- (For server, same effect if in single player mode) `/cropariaServer create <color> [type] [name]`
+Starting from **Croparia IF 0.2.6**, you can quickly create a custom crop definition using commands.
 
-Argument `<color>`, which indicates the color of the crop, is mandantory, and should be a heximal number with prefix `0x`. `[type]` (default to `crop`) and `[name]` (default to path name of the material ID) are optional.
+![Quick crop generation](https://github.com/user-attachments/assets/961996df-dfdf-41b2-97b0-1c3be9a3d5e7)
 
-If the command successfully executed, a json file will be generated in the [`cropPath`](Configurations), and you need to reboot the game to make it effective.
+As shown in the image above, hold the **material item** you wish your crop to produce in your **main hand**, and the **Croparia item** (indicating the crop's tier) in your **off hand**.
 
-![image](https://github.com/user-attachments/assets/28eeefb5-53d5-4ab4-8333-e546354ebe80)
+Then execute one of the following commands:
 
-You can click on the path shown in the chatbox to open the json file, and modify whatever you need following [instructions below]( #II. Text-based Crop Definition)
+- **Client-side (single-player/local)**:  
+  `/croparia create <color> [type] [name]`
 
-If the result shows "Duplicated crop...Try another name?", that means there's existing crop definition with the same name, or a duplicated file is in your [`cropPath`](Configurations).
+- **Server-side** (also works in single-player mode):  
+  `/cropariaServer create <color> [type] [name]`
 
-![image](https://github.com/user-attachments/assets/20030de7-19a8-445a-bc43-b3d81cdce7c9)
+### Command Arguments:
 
-Before you fix it, please make sure whether there is an existing crop that already meets your need. If not, click on the "try another name" in the former result, then use another name until no more duplication.
+- **`<color>` (required)**: Crop's color as a hexadecimal number (e.g., `0xFF0000`).
+- **`[type]` (optional)**: Crop category (default is `crop`). Other options include `animal`, `food`, `monster`, and `nature`.
+- **`[name]` (optional)**: Identifier for the crop (defaults to the item's ID path).
 
-## II. Text-based Crop Definition
+Upon successful execution, a JSON file is created in your [`cropPath`](Configurations). Restart your game to activate the changes.
 
-### 1. Know your material
+![Command success](https://github.com/user-attachments/assets/28eeefb5-53d5-4ab4-8333-e546354ebe80)
 
-You first need to know which item the crop is going to grow.
+You can directly open and modify this file by clicking the file path in the chat. For detailed editing instructions, refer to [Text-based Crop Definitions](#ii-text-based-crop-definition).
 
-To know this, you need to get the ID of the item. By using `F3 + H` in game, you will activate the advanced information for items, where the item ID is display in your inventory. Then try to manually copy it.
+If you receive the message **"Duplicated crop... Try another name?"**, this means a crop with the same identifier already exists, either built-in or in your [`cropPath`](Configurations).
 
-What's more, you can also use item tag (the one with `#` on the front) of the material. But please be noticed: if you use item tag to define material, the crop will only grow the first item matching the item tag.
+![Duplicate crop warning](https://github.com/user-attachments/assets/20030de7-19a8-445a-bc43-b3d81cdce7c9)
 
-Format:
+Before creating a new definition, verify if an existing crop already satisfies your requirements. If not, use the "try another name" suggestion and choose a unique identifier.
+
+---
+
+## II. Text-based Crop Definitions
+
+### Step 1: Identify the Material
+
+You must specify which item the crop will produce.
+
+Activate Minecraft's advanced item info with `F3 + H`, which displays item IDs in your inventory. Manually copy the desired ID.
+
+Alternatively, you may use an **item tag** (prefix with `#`). However, note that the crop will produce only the first matching item for the given tag.
+
+Example format:
+
 ```json
 {
   ...
-  "material": "modid:id_here" // Add a hash tag if it is an item tag
+  "material": "modid:item_id" // prefix with '#' if using item tag
   ...
 }
 ```
-### 2. Define the crop id
 
-Due to Minecraft registry rules, Croparia IF need you to provide a name as the id of the crop to generate corresponding items and blocks.
-The format of an id should be like `example`, which is the Minecraft identifer format but you should not declare namespace.
+---
+
+### Step 2: Define Crop ID
+
+Croparia IF requires a unique ID for each crop definition, following Minecraft's identifier format (lowercase, no spaces, underscores allowed). Do not include namespaces.
+
+Example format:
 
 ```json
 {
   ...
-  "name": "crop_id"
+  "name": "unique_crop_id"
   ...
 }
 ```
 
-### 3. Know your tier
+---
 
-The tier of a crop defines the tier of the croparia to craft the seeds. Usually, higher tier will make it harder to craft.
+### Step 3: Set Crop Tier
 
-By default, the tier is set to 1.
+The crop's **tier** determines crafting difficulty—higher tiers require more complex materials. The default tier is `1`.
 
-Format:
+Example format:
+
 ```json
 {
   ...
@@ -80,11 +102,14 @@ Format:
 }
 ```
 
-### 4. Know the color
+---
 
-You need to define the color of the crop so that Croparia IF can help you generate the appearance of the corresponding seeds, fruit and crop block.
+### Step 4: Define Crop Color
 
-Format:
+Define the crop's visual color using a hexadecimal value.
+
+Example format:
+
 ```json
 {
   ...
@@ -93,35 +118,44 @@ Format:
 }
 ```
 
-### 5. [Suggested] Dependencies
+---
 
-You are recommended to declare the mod dependencies, so that Croparia IF will only try to load the crop definition if the mod dependencies matches.
+### Step 5: (Recommended) Declare Dependencies
 
-Format:
+Optionally specify mod dependencies to conditionally load crops.
+
+Example format:
+
 ```json
 {
   ...
   "dependencies": [
-    ["first", "mod", "set"],
-    ["second", "mod", "set"]
+    ["mod_a", "mod_b"],
+    ["mod_c"]
   ]
   ...
 }
 ```
-Notice: The inner list returns true as long as any mod inside is loaded, the outer list returns true if only all the sub lists returns true.
 
-### 6. [Optional] Crop Type
+**Note:**  
+- Inner arrays (`["mod_a", "mod_b"]`) evaluate true if **any listed mod** is loaded.
+- Outer array evaluates true only if **all inner arrays** are true.
 
-Crop type is a template to define the models (i.e. "shapes") and textures of corresponding items and blocks. By default, the crop type is `crop`
+---
 
-Other available types:
+### Step 6: (Optional) Crop Type
+
+Crop types define default models and textures. Default type is `crop`.
+
+Available types:
 - `animal`
 - `crop`
 - `food`
 - `monster`
 - `nature`
 
-Format:
+Example format:
+
 ```json
 {
   ...
@@ -130,11 +164,17 @@ Format:
 }
 ```
 
-### 7. [Optional] Know the translation key
+---
 
-By default, Croparia IF will generate a translation key `crop.croparia.{crop name}` for the crop with default English result. If you want to use existing translation key, simply use it.
+### Step 7: (Optional) Use Existing Translation Key
 
-Format:
+Croparia IF auto-generates a translation key:  
+`crop.croparia.{crop_name}`
+
+Use a custom translation key if preferred.
+
+Example format:
+
 ```json
 {
   ...
@@ -143,38 +183,60 @@ Format:
 }
 ```
 
-### 8. [Optional] Customized tranlations
+---
 
-If there is not a existing translation key, or you do not want to use it, you can provide customized translations with following format:
+### Step 8: (Optional) Customized Translations
+
+If no suitable translation key exists, provide custom translations as shown:
+
 ```json
 {
   ...
   "translations": {
-    "en_us": "My translation result",
-    "zh_cn": "自定义的翻译结果"
+    "en_us": "Custom English name",
+    "zh_cn": "自定义中文名称"
   }
   ...
 }
 ```
 
-### 9. Create the crop file
+---
 
-By default, you should create an json file at `.../{GameDir}/crops/<filename>.json`
+### Step 9: Create and Save Crop File
 
-With all the steps above, the whole file (if all the optional field are set) should looks like this:
+Place the JSON file in:  
+`{GameDir}/crops/<filename>.json`
+
+A fully completed example (including optional fields):
+
 ```json
 {
-  "name": "crop_id",
-  "material": "material_item_id:here",
+  "name": "unique_crop_id",
+  "material": "modid:item_id",
   "type": "crop",
   "tier": 3,
   "translationKey": "item.modid.item",
   "color": "0x8b8b8b",
   "translations": {
-    "en_us": "My translation result",
-    "zh_cn": "自定义的翻译结果"
+    "en_us": "Custom English name",
+    "zh_cn": "自定义中文名称"
   }
 }
 ```
 
-Restart the game and your crop should now be present!
+Restart the game to see your custom crop in action!
+
+---
+
+## Frequently Asked Questions (Q&A)
+
+### How can I modify existing crops?
+
+- **Using KubeJS:**  
+  Refer to [KubeJS Support: Modify Crops](KubeJs-Support-‐-Modify-Crops) for runtime modifications.
+- **Using JSON definitions:**  
+  Create a [crop definition file](#ii-text-based-crop-definition) named identically to an existing crop to override it.
+
+### How can I remove a crop?
+
+Use the `blacklist` setting in [Configurations](Configurations). Restart the game afterward to apply changes.

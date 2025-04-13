@@ -1,4 +1,4 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+[< Back to Home](Home)
 
 Since 0.2.0-pre-2, Croparia IF has provided a tool to conveniently generate recipes for [infusor](Datapack-Customizations-%E2%80%90-Infusor-recipe-scheme) and [ritual stand](Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme).
 

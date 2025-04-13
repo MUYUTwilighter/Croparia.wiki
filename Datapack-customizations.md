@@ -1,4 +1,4 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+[< Back to Home](Home)
 
 Croparia IF provide considerable amount of features for users to customize things via data packs.
 

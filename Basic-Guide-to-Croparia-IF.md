@@ -1,4 +1,4 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+[< Back to Home](Home)
 
 This is a complete progression guide for Croparia IF based on Minecraft 1.20.1 with Croparia 0.2.4. If you're playing on version 1.18.2, some features might be missing (mentioned later).
 

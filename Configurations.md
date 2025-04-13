@@ -1,4 +1,4 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+[< Back to Home](Home)
 
 The config file is located at `.../{GameDir}/config/croparia.json`.
 

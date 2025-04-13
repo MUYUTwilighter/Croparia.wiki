@@ -1,4 +1,4 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+[< Back to Home](Home)
 
 The resource (textures, models) customization is provided by Minecraft, and surely you can edit resources in a vanilla way.
 

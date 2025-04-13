@@ -1,4 +1,4 @@
-[< Back to Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+[< Back to Home](Home)
 
 Since 0.2.0-pre-2, Croparia IF has provided commands to debug the crops.
 

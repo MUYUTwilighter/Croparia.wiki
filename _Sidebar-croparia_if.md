@@ -1,4 +1,4 @@
-> - [Home](https://github.com/MUYUTwilighter/Croparia/wiki)
+> - [Home](Home)
 
 **For Players**
 >> - [Basic Guide to Croparia IF](Basic-Guide-to-Croparia-IF)
