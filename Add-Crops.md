@@ -4,7 +4,7 @@ Croparia IF allows you to define new crops that can grow customized materials.
 
 You can either use [the Dalarion way](https://www.curseforge.com/minecraft/mc-mods/croparia) or follow the steps above to create your own crop.
 
-KubeJS is also an option to add crops, see also [KubeJS support - Add Crops](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support-%E2%80%90-Add-Crops).
+KubeJS is also an option to add crops, see also [KubeJS support - Add Crops](KubeJS-support-%E2%80%90-Add-Crops).
 
 **Notice: Your changes to the custom crops will only be effective after the game reboot.**
 
@@ -22,13 +22,13 @@ Then, type in command
 
 Argument `<color>`, which indicates the color of the crop, is mandantory, and should be a heximal number with prefix `0x`. `[type]` (default to `crop`) and `[name]` (default to path name of the material ID) are optional.
 
-If the command successfully executed, a json file will be generated in the [`cropPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations), and you need to reboot the game to make it effective.
+If the command successfully executed, a json file will be generated in the [`cropPath`](Configurations), and you need to reboot the game to make it effective.
 
 ![image](https://github.com/user-attachments/assets/28eeefb5-53d5-4ab4-8333-e546354ebe80)
 
 You can click on the path shown in the chatbox to open the json file, and modify whatever you need following [instructions below]( #II. Text-based Crop Definition)
 
-If the result shows "Duplicated crop...Try another name?", that means there's existing crop definition with the same name, or a duplicated file is in your [`cropPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations).
+If the result shows "Duplicated crop...Try another name?", that means there's existing crop definition with the same name, or a duplicated file is in your [`cropPath`](Configurations).
 
 ![image](https://github.com/user-attachments/assets/20030de7-19a8-445a-bc43-b3d81cdce7c9)
 

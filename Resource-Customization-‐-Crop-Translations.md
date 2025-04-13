@@ -1,4 +1,4 @@
-[< Back to Resource Customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization)
+[< Back to Resource Customization](Resource-Customization)
 
 The translation key for seed, fruit and crop blocks are template translations, meaning you only need to define the translations for the crop name.
 

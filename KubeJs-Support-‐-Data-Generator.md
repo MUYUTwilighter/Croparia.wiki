@@ -1,6 +1,6 @@
-[< Back to KubeJS-support](https://github.com/MUYUTwilighter/Croparia/wiki/KubeJS-support)
+[< Back to KubeJS-support](KubeJS-support)
 
-Please read [Datapack Customization - Data Generator](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations-%E2%80%90-Data-Generator) first to know what Data Generator is.
+Please read [Datapack Customization - Data Generator](Datapack-customizations-%E2%80%90-Data-Generator) first to know what Data Generator is.
 
 To use add Data Genertor via KubeJs, you need to follow these steps:
 

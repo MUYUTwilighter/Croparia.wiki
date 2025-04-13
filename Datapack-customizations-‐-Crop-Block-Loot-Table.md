@@ -1,4 +1,4 @@
-[< Back to Datapack-customizations](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations)
+[< Back to Datapack-customizations](Datapack-customizations)
 
 By default, the crop block loot table is located in the data pack location `.../data/croparia/loot_tables/blocks/block_crop_<CropName>.json`
 

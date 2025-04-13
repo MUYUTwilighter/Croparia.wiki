@@ -1,4 +1,4 @@
-[< Back to Resource Customization](https://github.com/MUYUTwilighter/Croparia/wiki/Resource-Customization)
+[< Back to Resource Customization](Resource-Customization)
 
 Three types of resource file are involved to define a seed appearance:
 - Item Model

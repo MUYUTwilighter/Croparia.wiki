@@ -1,12 +1,12 @@
-[< Back to Datapack-customizations](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations)
+[< Back to Datapack-customizations](Datapack-customizations)
 
-Data Generator is a template API to batch-process crops and generate recipes, loot tables and other files related to data pack. By default, there are some Data Generators located at [`packPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)`\generators` (visible after first world-join).
+Data Generator is a template API to batch-process crops and generate recipes, loot tables and other files related to data pack. By default, there are some Data Generators located at [`packPath`](Configurations)`\generators` (visible after first world-join).
 
 Cropara IF will tried to generate data files via Data Generators in that directory.
  
 ## Create your own Data Generator
 
-### 1. Create a text file into [`packPath`](https://github.com/MUYUTwilighter/Croparia/wiki/Configurations)`\generators`
+### 1. Create a text file into [`packPath`](Configurations)`\generators`
 
 The file name does not matter, as long as it is located at the correct directory and it is a text file.
 

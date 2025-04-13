@@ -1,4 +1,4 @@
-[< Back to Datapack-customizations](https://github.com/MUYUTwilighter/Croparia/wiki/Datapack-customizations)
+[< Back to Datapack-customizations](Datapack-customizations)
 
 This page explains the recipe scheme of infusion.
 
