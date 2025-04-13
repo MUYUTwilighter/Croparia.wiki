@@ -18,6 +18,7 @@
 >>> - [Data Generator](Datapack-customizations-%E2%80%90-Data-Generator) (batch processing)
 >> - [KubeJS support](KubeJS-support)
 >>> - [Add Crops](KubeJS-support-%E2%80%90-Add-Crops)
+>>> - [Modify Crops](KubeJs-Support-‐-Modify-Crops)
 >>> - [Data Generator](KubeJs-Support-%E2%80%90-Data-Generator)
 >> - [Recipe Wizard](Recipe-Wizard)
 >> - [Resource customization](Resource-Customization) (models, textures, translations)

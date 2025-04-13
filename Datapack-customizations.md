@@ -8,7 +8,7 @@ Here we are more focused on "where to" things, rather than data pack itself.
 In this category, you can get solutions for following things:
 - [Crop seed recipe](Datapack-customizations-%E2%80%90-Crop-Seed-Recipe)
 - [Crop fruit to material recipe](Datapack-customizations-%E2%80%90-Crop-Fruit-to-Material-Recipe)
-- [Crop block loot table](Datapack-customizations/Crop-Block-Loot-Table.md) (what will drop when destroying the crop block)
+- [Crop block loot table](Datapack-customizations-%E2%80%90-Crop-Block-Loot-Table) (what will drop when destroying the crop block)
 - [Infusor recipe scheme](Datapack-Customizations-%E2%80%90-Infusor-recipe-scheme)
 - [Ritual recipe scheme](Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme)
 - [Ritual structure](Datapack-Customizations-%E2%80%90-Ritual-Structure)
