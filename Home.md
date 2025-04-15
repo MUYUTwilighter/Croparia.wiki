@@ -14,3 +14,6 @@ For Developers:
 - [KubeJS support](KubeJS-support)
 - [Recipe Wizard](Recipe-Wizard)
 - [Resource customization](Resource-Customization) (models, textures, translations)
+
+Troubleshooting:
+- [Reload Issues](reload-issues)

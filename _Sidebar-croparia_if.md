@@ -27,3 +27,6 @@
 >>> - [Crop Fruit Appearance](Resource-Customization-%E2%80%90-Fruit-Appearance)
 >>> - [Crop Name Translation](Resource-Customization-%E2%80%90-Crop-Translations)
 >>> - [Add Crops](KubeJS-support-%E2%80%90-Add-Crops)
+
+**Troubleshooting**
+>> - [Reload Issues](reload-issues)
