@@ -1,5 +1,7 @@
 [< Back to KubeJS Support](KubeJS-support)
 
+# KubeJS Support for modifying crops
+
 Below is an example demonstrating how to modify existing crop properties at runtime.
 
 Although you can use [`CropRegistry`](KubeJS-support-‐-Add-Crops) to override existing crops, such changes only apply during the initial game load because they're tied to registry operations.

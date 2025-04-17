@@ -1,3 +1,5 @@
+# Home
+
 Welcome to the **Croparia-IF** wiki!
 
 If you are confused about questions like "How to craft..." or "How to build...", the answer is always "Install [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)".
@@ -10,7 +12,7 @@ For Developers:
 - [Add Crops](Add-Crops)
 - [Commands](Commands)
 - [Configuration](Configurations)
-- [Data customization](Datapack-customizations) (recipes & loot tables)
+- [Data customization](Datapack-Customizations) (recipes & loot tables)
 - [KubeJS support](KubeJS-support)
 - [Recipe Wizard](Recipe-Wizard)
 - [Resource customization](Resource-Customization) (models, textures, translations)

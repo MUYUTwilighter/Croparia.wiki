@@ -1,5 +1,7 @@
 [< Back to Resource Customization](Resource-Customization)
 
+# Fruit Appearance
+
 Three types of resource file are involved to define a fruit appearance:
 - Item Model
 - Item Texture

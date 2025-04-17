@@ -1,5 +1,7 @@
 [< Back to Resource Customization](Resource-Customization)
 
+# Crop Translations
+
 The translation key for seed, fruit and crop blocks are template translations, meaning you only need to define the translations for the crop name.
 
 For example, if there is already a translation for crop name `Iron Ingot`, then Croparia IF will generate crop seed name `Iron Ingot Seeds`, crop block name `Iron Ingot Crop Block` and fruit name `Iron Ingot Fruit`.

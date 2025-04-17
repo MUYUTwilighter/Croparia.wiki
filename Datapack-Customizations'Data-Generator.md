@@ -1,12 +1,14 @@
 Here's the optimized version of your documentation:
 
+# Data Generator
+
 ---
 
-[< Back to Datapack Customizations](Datapack-customizations)
+[< Back to Datapack Customizations](Datapack-Customizations)
 
 The **Data Generator** is a template-based API designed to batch-process crops, generating recipes, loot tables, and other datapack-related files. By default, several Data Generators are located at [`packPath`](Configurations)`\generators` (visible after first world load).
 
-Croparia IF automatically generates datapack files using the Data Generators found in this directory.
+Croparia IF automatically generates datapack files using the Data Generators found in this directory. The data files are generated before every datapack loading.
 
 ---
 

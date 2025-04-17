@@ -1,5 +1,7 @@
 [< Back to Home](Home)
 
+# Compatible Materials
+
 Here's the updated list of built-in compatible modded materials supported by Croparia IF:
 
 Compatibility is primarily defined through [Item Tags](https://minecraft.wiki/w/Item_tag_(Java_Edition)). 

@@ -1,14 +1,12 @@
-Here's a polished, optimized version of your documentation text:
-
----
-
 [< Back to Home](Home)
+
+# Add Crops
 
 Croparia IF allows you to define new crops that can produce customized materials.
 
 You can create new crops using either [the Dalarion way](https://www.curseforge.com/minecraft/mc-mods/croparia) or by following the detailed steps below.
 
-Additionally, you can use KubeJS. Refer to [KubeJS Support - Add Crops](KubeJS-support-%E2%80%90-Add-Crops) for details.
+Additionally, you can use KubeJS. Refer to [KubeJS Support - Add Crops](KubeJS-support.Add-Crops) for details.
 
 **Note:** Your changes to custom crops take effect only after restarting the game.
 

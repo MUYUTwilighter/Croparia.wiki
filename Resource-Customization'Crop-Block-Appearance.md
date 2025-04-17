@@ -1,5 +1,7 @@
 [< Back to Resource Customization](Resource-Customization)
 
+# Crop Block Appearance
+
 Three types of resource file are involved to define a crop block appearance:
 - Block State Definition: Map the block state properties to block model
 - Block Model: The model of a block with textures, Croparia IF provides block models presets.

@@ -1,4 +1,6 @@
-[< Back to Datapack-customizations](Datapack-customizations)
+[< Back to Datapack-Customizations](Datapack-Customizations)
+
+# Ritual Recipe Scheme
 
 This page explains the recipe scheme of ritual conversion.
 

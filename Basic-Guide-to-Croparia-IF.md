@@ -1,5 +1,7 @@
 [< Back to Home](Home)
 
+# Basic Guide to Croparia IF
+
 This is a complete progression guide for Croparia IF based on Minecraft 1.20.1 with Croparia 0.2.4. If you're playing on version 1.18.2, some features might be missing (mentioned later).
 
 Since the mod introduces new recipe types and multi-block structures, it's strongly recommended to install [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) or [EMI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items).

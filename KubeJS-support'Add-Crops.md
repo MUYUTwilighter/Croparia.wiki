@@ -1,5 +1,7 @@
 [< Back to KubeJS-support](KubeJS-support)
 
+# KubeJS Support for adding crops
+
 This page shows how you can add your custom crop via KubeJS.
 
 As the crop registration is related to item & block registration, you have to do it in [`kubejs\startup_scripts`](https://kubejs.com/wiki/folder-structure/startup-scripts). And **DO NOT** reload the script after the registration!

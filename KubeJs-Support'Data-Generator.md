@@ -1,6 +1,8 @@
 [< Back to KubeJS-support](KubeJS-support)
 
-Please read [Datapack Customization - Data Generator](Datapack-customizations-%E2%80%90-Data-Generator) first to know what Data Generator is.
+# KubeJS Support for Data Generator
+
+Please read [Datapack Customization - Data Generator](Datapack-Customizations.Data-Generator) first to know what Data Generator is.
 
 To use add Data Genertor via KubeJs, you need to follow these steps:
 

@@ -1,4 +1,6 @@
-[< Back to Datapack-customizations](Datapack-customizations)
+[< Back to Datapack-Customizations](Datapack-Customizations)
+
+# Ritual Structure
 
 The ritual structure is defined as a type of recipe here. The structure defined supports rotation and reflections.
 
@@ -86,5 +88,5 @@ Fields:
 Some special characters are used for particular functions:
 - `[SPACE]`: match any block
 - `.`: match only air block
-- `$`: mark the position as input block for [ritual recipes](Datapack-Customizations-%E2%80%90-Ritual-recipe-scheme)
+- `$`: mark the position as input block for [ritual recipes](Datapack-Customizations.Ritual-Recipe-Scheme)
 - `*`: mark the position as the ritual stand block

@@ -1,5 +1,7 @@
 [< Back to Home](Home)
 
+# Commands
+
 Since 0.2.0-pre-2, Croparia IF has provided commands to debug the crops.
 
 ## Client commands
@@ -22,3 +24,9 @@ Client commands only uses data from the client locally, it may not reflect the s
 - `cropariaServer infusor [true/false]`: Set enability for infusor
 - `cropariaServer ritual`: Display enability for ritual stand
 - `cropariaServer ritual [true/false]`: Set enability for ritual stand
+- `cropariaServer fruitUse`: Display the enability for fruit usage
+- `cropariaServer fruitUse [true/false]`: Set the enability for fruit usage
+- `cropariaServer autoReload`: Display enability for datapack auto-reload, see details in [reload-issues](reload-issues)
+- `cropariaServer autoReload [true/false]`: Set enability for datapack auto-reload
+- `cropariaServer override`: Display enability for override mode of data file generation
+- `cropariaServer override [true/false]`: Set enability for override mode of data file generation
